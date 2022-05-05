@@ -1,0 +1,1 @@
+Rose Stock Taker
