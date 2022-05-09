@@ -4,6 +4,14 @@ Create an application for The Peony People NZ which tracks their current stock l
 ### Stakeholder:
 The Peony People NZ as this application is being created for their business.
 
+### Relvant Implictaions
+## Functionality
+The functionality of a program is a very important implication. It is very important for my program as it needs to work correctly and accurately as it is working with exact amounts and finding totals for sales and stock
+
+## Usablility
+Usability of a program is very important regarding my program as the stakeholders are wanting something that is very simplistic to use and has straightforward procedures to get their wanted results. 
+
+
 ### The Data Input:
 The input will be the number of stems they pick a day for each plant (there are 3 species). Another input will be the number of stems they sell that day.
 
@@ -12,8 +20,6 @@ For both inputs, a total stock for each species will be outputted and readjusted
 
 ### Data Storage:
 Data storage will probably be in form of an excel sheet (still working out)
-
-
 
 ###  GUI Plan
 ![20220509_121949](https://user-images.githubusercontent.com/104952471/167322706-12e5ed98-9be2-4429-b0a4-d85a5fe4e7e0.jpg)
