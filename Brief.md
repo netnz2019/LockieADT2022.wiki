@@ -4,7 +4,7 @@ Create an application for The Peony People NZ which tracks their current stock l
 ## Stakeholder:
 The Peony People NZ as this application is being created for their business.
 
-## Relevant Implications
+## Relevant Implications:
 
 ### Functionality
 The functionality of a program is a very important implication. It is very important for my program as it needs to work correctly and accurately as it is working with exact amounts and finding totals for sales and stock
