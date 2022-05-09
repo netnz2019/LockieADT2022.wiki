@@ -4,13 +4,16 @@ Create an application for The Peony People NZ which tracks their current stock l
 ## Stakeholder:
 The Peony People NZ as this application is being created for their business.
 
-## Relvant Implictaions
+## Relevant Implications
+
 ### Functionality
 The functionality of a program is a very important implication. It is very important for my program as it needs to work correctly and accurately as it is working with exact amounts and finding totals for sales and stock
 
 ### Usablility
 Usability of a program is very important regarding my program as the stakeholders are wanting something that is very simplistic to use and has straightforward procedures to get their wanted results. 
 
+### Sustainability and Future-Proofing
+Sustainability and future-proofing are other key implications as the program will need to be adjusted if the stakeholder decides to grow their business by adding a new type of flower. In order to future proof the program I will need to be able to add new flowers (objects) to the program relatively easily.
 
 ## The Data Input:
 The input will be the number of stems they pick a day for each plant (there are 3 species). Another input will be the number of stems they sell that day.
