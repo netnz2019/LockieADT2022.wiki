@@ -4,6 +4,8 @@ Create an application for The Peony People NZ which tracks their current stock l
 ## Stakeholder:
 The Peony People NZ as this application is being created for their business.
 
+## Stakeholder Requirements:
+
 ## Relevant Implications:
 
 ### Functionality
