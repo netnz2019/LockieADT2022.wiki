@@ -1,3 +1,5 @@
+# Lockie's DT Project
+
 ## Brief:
 Create an application for The Peony People NZ which tracks their current stock levels so they know how many stems of each plant they have at one time. This will allow them to know how many stems they will have at any time which will allow them to give their customers a better representation of their total stock.
 
