@@ -1,4 +1,5 @@
-## Week 1 05/13
+## Week 1 
+05/13
 
 Created my project idea and started to do my plan. Planned out GUI ideas and covered important implications. Need to meet with stakeholders and cover what is important to them in the program. I also need to get their opinion on my GUI plan.
 
