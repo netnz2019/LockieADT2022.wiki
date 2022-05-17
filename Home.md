@@ -34,12 +34,14 @@ Data storage will probably be in form of an excel sheet (still working out)
 
 ##  GUI Plan
 ## Idea 1
-![20220509_121949](https://user-images.githubusercontent.com/104952471/167322706-12e5ed98-9be2-4429-b0a4-d85a5fe4e7e0.jpg)
+![20220510_092734 (1)](https://user-images.githubusercontent.com/104952471/168929396-4896aece-cccc-4422-be23-6da9f8ef054c.jpg | width=100)
+
+
 
 This is my first idea for my GUI set-up for the program. It is relatively simple as it only requires printing and takes in very specific values. The GUI is set up so it is easy to use and understand stand. Also, it is spread across two tabs to avoid clutter. 
 
 ## Idea 2
-![20220510_092734](https://user-images.githubusercontent.com/104952471/167502219-ed906aae-9fbd-4cc5-bf60-15ddc635784b.jpg)
+
 This is another idea for the GUI. Overall I prefer the first GUI idea as the combo box makes more sense usability wise and aesthetically as it will reduce clutter on the user interface. 
 
 ## Stakeholder's opinion
