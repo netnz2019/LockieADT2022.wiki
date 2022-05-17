@@ -7,6 +7,7 @@ Create an application for The Peony People NZ which tracks their current stock l
 The Peony People NZ as this application is being created for their business.
 
 ## Stakeholder Requirements:
+The main requirements for this program are that the user interface needs to be easy to understand and navigate through while maintaining the functionality of the program. It needs to be easily accessible and save data to be accessed at later dates.
 
 ## Relevant Implications:
 
@@ -42,4 +43,4 @@ This is my first idea for my GUI set-up for the program. It is relatively simple
 This is another idea for the GUI. Overall I prefer the first GUI idea as the combo box makes more sense usability wise and aesthetically as it will reduce clutter on the user interface. 
 
 ## Stakeholder's opinion
-
+Personally, I prefer option one as the combo boxes reduce overall clutter on the user interface.
