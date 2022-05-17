@@ -52,7 +52,7 @@ This is another idea for the GUI. Overall I prefer the first GUI idea as the com
 Personally, I prefer option one as the combo boxes reduce overall clutter on the user interface.
 
 ## Data Structure
-
+These designs cover the structure of the program and how the data is going to move throughout it and be stored.
 ### Adding Data
 ![20220518_113636](https://user-images.githubusercontent.com/104952471/168929770-d5d670f2-1780-476a-a9f6-e0d6c7ea02ea.jpg)
 
