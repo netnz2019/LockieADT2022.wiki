@@ -1,3 +1,5 @@
+
+
 # Lockie's DT Project
 
 ## Brief:
@@ -55,5 +57,5 @@ Personally, I prefer option one as the combo boxes reduce overall clutter on the
 ![20220518_113636](https://user-images.githubusercontent.com/104952471/168929770-d5d670f2-1780-476a-a9f6-e0d6c7ea02ea.jpg)
 
 ### Viewing Data
-![20220518_113510](https://user-images.githubusercontent.com/104952471/168929799-eaf23399-d9f5-484c-a1b1-88032d5a6c92.jpg)
+![20220518_114818](https://user-images.githubusercontent.com/104952471/168930103-2b4cc359-f8ab-4f9c-9955-3bae9de60f0c.jpg)
 
