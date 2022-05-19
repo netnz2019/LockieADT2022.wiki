@@ -5,3 +5,11 @@ Created my project idea and started to do my plan. Planned out GUI ideas and cov
 
 Kanban board
 ![image](https://user-images.githubusercontent.com/104952471/168499079-b944b310-3595-424e-af8b-3e0bc4bf3b5f.png)
+
+## Week 2
+05/20
+
+This week I was able to meet with the stakeholders and discuss their requirements and get feedback on the GUI's no serious changes to my plan had to be made which was good. Created the data structure for both parts of the program. Need to get a plan together to allow me to save the data to an excel sheet. Overall pretty good progress on the planning side, next week will need to start the nitty-gritty stuff in net-beans.
+
+Kanban board
+![image](https://user-images.githubusercontent.com/104952471/169406006-fed2c0b5-fff5-4e5a-a8aa-5ab8a8b2e2b8.png)
