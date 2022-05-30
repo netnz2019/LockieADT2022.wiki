@@ -19,5 +19,11 @@ Kanban board
 
 This week I created my basic GUI in Netbeans, I need to meet with stakeholders again to get their response but it is all looking relatively good. Made a start on how my filing system is going to work. Original idea was to use excel sheets but implementing them in java would be rather difficult and I could get the same result by using CSV files. The next step is to meet with stakeholders and test the CSV file saving.
 
+Current GUI
+![image](https://user-images.githubusercontent.com/104952471/171060544-9827dd44-44b1-4700-b289-da4ce0c0c914.png)
+
+![image](https://user-images.githubusercontent.com/104952471/171060567-76a8fe77-74b9-42eb-9446-5746088ea868.png)
+
+
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/170898649-12164b0e-298d-41ff-b021-33827917735f.png)
