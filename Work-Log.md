@@ -13,3 +13,11 @@ This week I was able to meet with the stakeholders and discuss their requirement
 
 Kanban board
 ![image](https://user-images.githubusercontent.com/104952471/169406006-fed2c0b5-fff5-4e5a-a8aa-5ab8a8b2e2b8.png)
+
+## Week 3 
+05/27
+
+This week I created my basic GUI in Netbeans, I need to meet with stakeholders again to get their response but it is all looking relatively good. Made a start on how my filing system is going to work. Original idea was to use excel sheets but implementing them in java would be rather difficult and I could get the same result by using CSV files. The next step is to meet with stakeholders and test the CSV file saving.
+
+Kanban Board
+![image](https://user-images.githubusercontent.com/104952471/170898649-12164b0e-298d-41ff-b021-33827917735f.png)
