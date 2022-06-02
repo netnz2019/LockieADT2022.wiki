@@ -27,3 +27,11 @@ Current GUI
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/170898649-12164b0e-298d-41ff-b021-33827917735f.png)
+
+## Week 4
+06/03
+
+This week I have accomplished quite a bit regarding my program. I have gotten my dropdown boxes to activate specific code which loads data from a file (There is still testing to be done to make sure everything is working smoothly.) I've made classes for the specific flowers so they can be filtered out easily. I will organise a meeting with stakeholders in a couple of days just to get their opinion on the progress so far.
+
+Kanban Board
+![image](https://user-images.githubusercontent.com/104952471/171524760-512f063d-6c61-4f1d-b763-b74ffc75d5d1.png)
