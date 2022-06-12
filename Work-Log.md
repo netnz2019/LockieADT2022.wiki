@@ -35,3 +35,11 @@ This week I have accomplished quite a bit regarding my program. I have gotten my
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/171524760-512f063d-6c61-4f1d-b763-b74ffc75d5d1.png)
+
+## Week 4
+06/10
+
+This week I didn't have much time to work on my project due to public holidays, illness and just being busy. However, I did manage to meet with the stakeholders and get their opinion on my progress so far.
+
+Stakeholder Notes
+
