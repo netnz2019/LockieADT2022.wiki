@@ -43,3 +43,4 @@ This week I didn't have much time to work on my project due to public holidays, 
 
 Stakeholder Notes
 
+- So far happy with the progress and the features look suitable for the business that we run. Later down the line when the program has evolved I will be interested in any usability adjustments that may arise. Overall looking good. 
