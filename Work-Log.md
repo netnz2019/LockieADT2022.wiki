@@ -46,4 +46,10 @@ Stakeholder Notes
 - So far happy with the progress and the features look suitable for the business that we run. Later down the line when the program has evolved I will be interested in any usability adjustments that may arise. Overall looking good. 
 
 ## Week 6
+06/24
+
+This week I came across a few issues as I am finalizing my file loading area of the program. I came across an issue with the format of my code which I resolved and another issue with the printing of the data. All has been resolved which is good and I am moving on to loading the data from the text file onto the GUI in the view section of the program. Overall everything is going pretty well but printing to the GUI will be my next big obstacle. 
+
+Kanban Board
+![image](https://user-images.githubusercontent.com/104952471/175843114-2d76f473-4f74-4ecc-9ed2-69c4bada55cd.png)
 
