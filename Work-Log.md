@@ -53,3 +53,13 @@ This week I came across a few issues as I am finalizing my file loading area of 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/175843114-2d76f473-4f74-4ecc-9ed2-69c4bada55cd.png)
 
+## Week 7
+30/06
+
+This week I continued working on reading files, I have managed to get the program to read the fill and put it into the correct class so I can utilize the different variables that are on the variable individually. 
+![image](https://user-images.githubusercontent.com/104952471/176549549-921243bd-614f-465b-9caf-b2cdb4d415de.png)
+This part of the code prints out the first piece of data which is in the format of class "Coral" and is the sold variable. SO far happy with my progress my next step is to print the data from the txt file to my GUI.
+
+Kanban Board
+![image](https://user-images.githubusercontent.com/104952471/176549311-b9c28027-f269-497c-802c-064686b5c156.png)
+
