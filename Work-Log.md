@@ -61,5 +61,6 @@ This week I continued working on reading files, I have managed to get the progra
 This part of the code prints out the first piece of data which is in the format of class "Coral" and is the sold variable. SO far happy with my progress my next step is to print the data from the txt file to my GUI.
 
 Kanban Board
-![image](https://user-images.githubusercontent.com/104952471/176549311-b9c28027-f269-497c-802c-064686b5c156.png)
+![image](https://user-images.githubusercontent.com/104952471/176549953-b38f21d3-050c-4a66-ae08-34e3274d30f2.png)
+
 
