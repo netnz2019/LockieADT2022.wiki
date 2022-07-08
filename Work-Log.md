@@ -92,8 +92,15 @@ At the start of this week, I managed to complete the majority of the Viewing of 
 
 ![image](https://user-images.githubusercontent.com/104952471/177063512-70c7d7f5-52b7-49b0-b432-0c8db63a6e2c.png)
 
-Overall I am happy with how it is working, the GUI ade needs a little more attention but I want to focus on getting the program itself working before adjusting the GUI. My next step for this week is to program a way to gather data from the GUI and save it to one of the text files. Before I made a start on that a managed to set boundaries for the JSpinners which I am using for the entering of data. The JSpinners won't go below 0 and the maximum isn't determined yet. As I have hit the milestone of completing the viewing section of the program I need to have a third stakeholder meeting to gather any opinions or concerns about the program. I will also ask what the Jspinners maximum should be.
+Overall I am happy with how it is working, the GUI needs a little more attention but I want to focus on getting the program itself working before adjusting the GUI. My next step for this week is to program a way to gather data from the GUI and save it to one of the text files. Before I made a start on that a managed to set boundaries for the JSpinners which I am using for the entering of data. The JSpinners won't go below 0 and the maximum isn't determined yet. As I have hit the milestone of completing the viewing section of the program I need to have a third stakeholder meeting to gather any opinions or concerns about the program. I will also ask what the Jspinners maximum should be.
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/177063378-583ab73e-50db-4ebe-b258-eb644b427f64.png)
 
+#Issue
+
+Previously the way data was entered into my program was just by JSpinners due to the ease of setting boundaries for them. However, this type of boundary setting does not meet the curriculum 
+
+End 07/8
+
+This week I managed to make a lot of progress. I have finished the saving/adding part of the program which was my main goal for this week. It is working well and for all flowers. At this point the bulk of the coding is complete. My next steps are to set up boundaries for 
