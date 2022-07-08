@@ -43,12 +43,12 @@ This week I didn't have much time to work on my project due to public holidays, 
 
 Stakeholder Notes
 
-- So far happy with the progress and the features look suitable for the business that we run. Later down the line when the program has evolved I will be interested in any usability adjustments that may arise. Overall looking good. 
+- So far happy with the progress and the features look suitable for the business we run. Later down the line when the program has evolved I will be interested in any usability adjustments that may arise. Overall looking good. 
 
 ## Week 6
 06/24
 
-This week I came across a few issues as I am finalizing my file loading area of the program. I came across an issue with the format of my code which I resolved and another issue with the printing of the data. All has been resolved which is good and I am moving on to loading the data from the text file onto the GUI in the view section of the program. Overall everything is going pretty well but printing to the GUI will be my next big obstacle. 
+This week I came across a few issues as I am finalising my file loading area of the program. I came across an issue with the format of my code which I resolved and another issue with the printing of the data. All has been resolved which is good and I am moving on to loading the data from the text file onto the GUI in the view section of the program. Overall everything is going pretty well but printing to the GUI will be my next big obstacle. 
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/175843114-2d76f473-4f74-4ecc-9ed2-69c4bada55cd.png)
@@ -63,6 +63,19 @@ This part of the code prints out the first piece of data which is in the format 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/176549953-b38f21d3-050c-4a66-ae08-34e3274d30f2.png)
 
+## Testing Print To GUI
+In this test, I am wanting the values on the text file
+![image](https://user-images.githubusercontent.com/104952471/177903009-77622072-b3b4-401c-a0fa-330b73a10a8f.png)
+
+to be loaded from the text file to the program and then have them set as the correct variables
+![image](https://user-images.githubusercontent.com/104952471/177903191-8c13a879-9ab5-4942-bb7c-e06ce3702ad4.png)
+
+Finally to be loaded onto the GUI to be able to be viewed easily by the user
+![image](https://user-images.githubusercontent.com/104952471/177903278-a9b52fbf-fb1c-44b5-9134-db762aaf79c6.png)
+
+
+
+
 ## Week 8 
 
 Start 07/4
@@ -71,7 +84,7 @@ At the start of this week, I managed to complete the majority of the Viewing of 
 
 ![image](https://user-images.githubusercontent.com/104952471/177063512-70c7d7f5-52b7-49b0-b432-0c8db63a6e2c.png)
 
-Overall I am happy with how it is working, the GUI ade needs a little more attention but I want to focus on getting the program itself working before adjusting the GUI. My next step for this week is to program a way to gather data from the GUI and save it to one of the text files. Before I made a start on that a managed to set boundaries for the JSpinners which I am using for the entering of data. The JSpinners won't go below 0 and the maximum isn't determined yet. As I have hit a milestone of completing the viewing section of the program I'm needing to have a third stakeholder meeting to gather any opinions or concerns about the program. I will also ask what the Jspinners maximum should be.
+Overall I am happy with how it is working, the GUI ade needs a little more attention but I want to focus on getting the program itself working before adjusting the GUI. My next step for this week is to program a way to gather data from the GUI and save it to one of the text files. Before I made a start on that a managed to set boundaries for the JSpinners which I am using for the entering of data. The JSpinners won't go below 0 and the maximum isn't determined yet. As I have hit the milestone of completing the viewing section of the program I need to have a third stakeholder meeting to gather any opinions or concerns about the program. I will also ask what the Jspinners maximum should be.
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/177063378-583ab73e-50db-4ebe-b258-eb644b427f64.png)
