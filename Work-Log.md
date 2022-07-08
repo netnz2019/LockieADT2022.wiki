@@ -64,16 +64,24 @@ Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/176549953-b38f21d3-050c-4a66-ae08-34e3274d30f2.png)
 
 ## Testing Print To GUI
+
 In this test, I am wanting the values on the text file
+
 ![image](https://user-images.githubusercontent.com/104952471/177903009-77622072-b3b4-401c-a0fa-330b73a10a8f.png)
 
-to be loaded from the text file to the program and then have them set as the correct variables
+to be loaded from the text file to the main class, then have them set to the correct variables.
+
 ![image](https://user-images.githubusercontent.com/104952471/177903191-8c13a879-9ab5-4942-bb7c-e06ce3702ad4.png)
 
-Finally to be loaded onto the GUI to be able to be viewed easily by the user
+Once the variables are set the data then is transferred onto the GUI to be able to be viewed easily by the user.
+
 ![image](https://user-images.githubusercontent.com/104952471/177903278-a9b52fbf-fb1c-44b5-9134-db762aaf79c6.png)
 
+## Results
 
+![image](https://user-images.githubusercontent.com/104952471/177903655-e316cc3c-d3fb-4a00-97bf-af7c76e915fe.png)
+
+Everything work really well in the test and the program did what it was intended to do. It was able to transfer the data kept in the text file to the GUI and make a math calculation to find the Total Stock of the flower as that data isn't stored on the file. Overall I ma glad that it works and now I will be able to move on to creating the code for the other flowers.
 
 
 ## Week 8 
