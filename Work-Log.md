@@ -97,10 +97,10 @@ Overall I am happy with how it is working, the GUI needs a little more attention
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/177063378-583ab73e-50db-4ebe-b258-eb644b427f64.png)
 
-#Issue
+# Issue
 
-Previously the way data was entered into my program was just by JSpinners due to the ease of setting boundaries for them. However, this type of boundary setting does not meet the curriculum 
+Previously the way data was entered into my program was just by JSpinners due to the ease of setting boundaries for them. However, this type of boundary setting does not meet the curriculum. To meet the curriculum I changed the JSpineers to TextFeilds and will need to write some boundary-setting code
 
 End 07/8
 
-This week I managed to make a lot of progress. I have finished the saving/adding part of the program which was my main goal for this week. It is working well and for all flowers. At this point the bulk of the coding is complete. My next steps are to set up boundaries for 
+This week I managed to make a lot of progress. I have finished the saving/adding part of the program which was my main goal for this week. It is working well and for all flowers. At this point the bulk of the coding is complete. My next steps are to set up boundaries for the required inputs, have a 3rd stakeholder meeting and make some adjustments to my GUI.
