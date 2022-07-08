@@ -104,3 +104,7 @@ Previously the way data was entered into my program was just by JSpinners due to
 End 07/8
 
 This week I managed to make a lot of progress. I have finished the saving/adding part of the program which was my main goal for this week. It is working well and for all flowers. At this point the bulk of the coding is complete. My next steps are to set up boundaries for the required inputs, have a 3rd stakeholder meeting and make some adjustments to my GUI.
+
+Kannan Board
+![image](https://user-images.githubusercontent.com/104952471/177906072-a566f5a9-e8d3-44e3-9699-00f1f2152d56.png)
+
