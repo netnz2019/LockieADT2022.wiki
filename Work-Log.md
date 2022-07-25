@@ -108,14 +108,24 @@ This week I managed to make a lot of progress. I have finished the saving/adding
 Kannan Board
 ![image](https://user-images.githubusercontent.com/104952471/177906072-a566f5a9-e8d3-44e3-9699-00f1f2152d56.png)
 
+## Boundry Setting
 
-
+I have started setting up the boundaries for my program. They are going to be located in the Add Data section of the program and will only allow Positive Whole Numbers through.
 
 ![image](https://user-images.githubusercontent.com/104952471/180673222-932a049c-8579-4896-8759-01d442ea112d.png)
 
+This was my first test to see the best way to check for any letters in the entered value. If the program detected letters it would print out "Yes". Thankfully this worked so I moved on to making it more specific.
 
 
 ![image](https://user-images.githubusercontent.com/104952471/180675030-3ffe2c91-b399-4ba6-a8b5-49912e44fe61.png)
 
+This was my second test to shorten my if statement and make it target both lowercase letters and uppercase. If it detected any letters it would print an error message as shown in the image below.
+
 ![image](https://user-images.githubusercontent.com/104952471/180675055-706c2922-bec6-4332-a21f-50dedd844836.png)
+
+The next step was to check for negative values and decimal points. This step was very easy as I just added "-" and "." to the existing if statement. As shown below.
+
+![image](https://user-images.githubusercontent.com/104952471/180879743-2d7b5cf6-5400-40aa-b062-4a5e894492eb.png)
+
+![image](https://user-images.githubusercontent.com/104952471/180879825-c01bd0ed-4942-4312-98c2-41e1ac60b4d2.png)
 
