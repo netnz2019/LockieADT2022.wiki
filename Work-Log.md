@@ -108,3 +108,7 @@ This week I managed to make a lot of progress. I have finished the saving/adding
 Kannan Board
 ![image](https://user-images.githubusercontent.com/104952471/177906072-a566f5a9-e8d3-44e3-9699-00f1f2152d56.png)
 
+
+
+
+![image](https://user-images.githubusercontent.com/104952471/180673222-932a049c-8579-4896-8759-01d442ea112d.png)
