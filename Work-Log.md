@@ -97,7 +97,7 @@ Overall I am happy with how it is working, the GUI needs a little more attention
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/177063378-583ab73e-50db-4ebe-b258-eb644b427f64.png)
 
-# Issue
+### Issue
 
 Previously the way data was entered into my program was just by JSpinners due to the ease of setting boundaries for them. However, this type of boundary setting does not meet the curriculum. To meet the curriculum I changed the JSpineers to TextFeilds and will need to write some boundary-setting code
 
