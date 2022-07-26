@@ -86,7 +86,7 @@ Everything work really well in the test and the program did what it was intended
 
 ## Week 8 
 
-Start 07/4
+###Start 07/4
 
 At the start of this week, I managed to complete the majority of the Viewing of the data section of my program. This is a big milestone as it marks the rough halfway point of the programming process. An image of the GUI printing the data is below
 
@@ -101,7 +101,7 @@ Kanban Board
 
 Previously the way data was entered into my program was just by JSpinners due to the ease of setting boundaries for them. However, this type of boundary setting does not meet the curriculum. To meet the curriculum I changed the JSpineers to TextFeilds and will need to write some boundary-setting code
 
-End 07/8
+###End 07/8
 
 This week I managed to make a lot of progress. I have finished the saving/adding part of the program which was my main goal for this week. It is working well and for all flowers. At this point the bulk of the coding is complete. My next steps are to set up boundaries for the required inputs, have a 3rd stakeholder meeting and make some adjustments to my GUI.
 
