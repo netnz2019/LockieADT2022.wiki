@@ -134,5 +134,6 @@ The next step was to check for negative values and decimal points. This step was
 In this meeting, I was able to show my stakeholder the program fully operating for the first time. They were very pleased with the result and how data is entered, viewed and stored. However, they were wanting confirmation text when data has been added because after hitting "Save Data" there is no response in the GUI to show that it was successful. The only way to check if the program saved the data successfully is by going to the text file itself. This is a very good idea as it helps with overall usability and will let you know if you saved the data to the incorrect file by mistake.
 
 ![image](https://user-images.githubusercontent.com/104952471/181117719-649fc215-bff7-41ba-91e7-58393eeb8584.png)
+
 I have added a line of text which appears when data is successfully saved, it also tells you what file it saves to.
 
