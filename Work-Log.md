@@ -137,3 +137,14 @@ In this meeting, I was able to show my stakeholder the program fully operating f
 
 I have added a line of text which appears when data is successfully saved, it also tells you what file it saves to.
 
+## Week 9
+
+This week I was able to get my boundary setting complete which was great as it gets me closer to fully finishing my project. I also managed to add comments to my 2 main files while still needing to comment on the last 3. I also added some usability features as requested by the stakeholders and am looking to add their logo in but am encountering an error in its loading. My next steps are to have another look at the loading of the image, comment on the rest of my files and start addressing the implications.
+
+The image below shows my commitment to GitHub as I have been using this tool regularly.
+![image](https://user-images.githubusercontent.com/104952471/181639364-5f4e0023-8c7c-4a90-8d1e-c7b04e532704.png)
+
+
+Kanban Board
+
+![image](https://user-images.githubusercontent.com/104952471/181640342-689b0ec7-df79-45f5-9179-0489d3dd32cf.png)
