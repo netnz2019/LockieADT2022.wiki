@@ -20,7 +20,7 @@ The functionality of a program is a significant implication. It is very importan
 Usability of a program is very important regarding my program as the stakeholders are wanting something that is very simplistic to use and has straightforward procedures to get their wanted results. 
 
 ### Error Prevention
-Error prevention in a program is very important as if an error occurs once the program has been sent to the user it will be 
+Error prevention in a program is very important as if an error occurs once the program has been sent to the user it will require you to go back and fix it. The best way to prevent this is to test as many outcomes as possible and have error messages from user errors.
 
 ## The Data Input:
 The input will be the number of stems they pick a day for each plant (there are 3 species). Another input will be the number of stems they sell that day.
