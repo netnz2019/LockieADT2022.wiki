@@ -19,11 +19,8 @@ The functionality of a program is a significant implication. It is very importan
 ### Usablility
 Usability of a program is very important regarding my program as the stakeholders are wanting something that is very simplistic to use and has straightforward procedures to get their wanted results. 
 
-### Sustainability and Future-Proofing
-Sustainability and future-proofing are other key implications. The program will need to be adjusted if the stakeholder decides to grow their business by adding a new type of flower. In order to future proof the program I will need to be able to add new flowers (objects) to the program relatively easily.
-
-### End-User Considerations
-End-User Considerations just cover the needs of the end-user and if they are met. This is an important implication as this program will need to be crafted to the stakeholder's needs as it will be used frequently through the harvest season.
+### Error Prevention
+Error prevention in a program is very important as if an error occurs once the program has been sent to the user it will be 
 
 ## The Data Input:
 The input will be the number of stems they pick a day for each plant (there are 3 species). Another input will be the number of stems they sell that day.
