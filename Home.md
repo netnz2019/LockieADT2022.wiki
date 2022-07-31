@@ -14,7 +14,7 @@ The main requirements for this program are that it needs to be able to save data
 ## Relevant Implications:
 
 ### Functionality
-The functionality of a program is a significant implication. It is very important for my program as it needs to work correctly and accurately as it is working with exact amounts and finding totals for sales and stock
+The functionality of a program is a significant implication. It is very important for my program as it needs to work correctly and accurately as it is working with exact amounts and finding totals for sales and stock. In my program to meet the functionality requirements, I made sure that my program did exactly what the stakeholders wanted it to do which was to store their daily picked and sold flowers so they can see their total stock, sold, and picked. I have completed the storing of all this data for all three different types of flowers. The information entered for the flowers are stored in separate files to avoid errors in information and 
 
 ### Usablility
 Usability of a program is very important regarding my program as the stakeholders are wanting something that is very simplistic to use and has straightforward procedures to get their wanted results. 
@@ -26,7 +26,7 @@ Error prevention in a program is very important as if an error occurs once the p
 The input will be the number of stems they pick a day for each plant (there are 3 species). Another input will be the number of stems they sell that day.
 
 ## The Data Output:
-For both inputs, a total stock for each species will be outputted and readjusted with the stems that are picked that day and the ones that are sold that day as well. As well as total stems gained and sold.
+For both inputs, a total stock for each species will be outputted and readjusted with the stems picked that day and the ones sold that day. As well as total stems gained and sold.
 
 ## Data Storage:
 Data storage will probably be in form of an excel sheet (still working out)
