@@ -148,3 +148,13 @@ The image below shows my commitment to GitHub as I have been using this tool reg
 Kanban Board
 
 ![image](https://user-images.githubusercontent.com/104952471/181640342-689b0ec7-df79-45f5-9179-0489d3dd32cf.png)
+
+
+## Week 10 
+
+I am coming to the end of the project as I have finished all the required parts of the program. I managed to get the logo to load onto the GUI and have added a bit more error prevention. All I have left to do is some final checks with the Stakeholder and a recording of my program in action, aswell as a final statement regarding the tools I used and summarizing the programming journey. 
+
+Kanban Board
+
+![image](https://user-images.githubusercontent.com/104952471/182957699-835ba0dc-c562-4823-934f-be597c0fcc3e.png)
+
