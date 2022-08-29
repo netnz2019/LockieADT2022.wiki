@@ -58,7 +58,7 @@ Kanban Board
 
 This week I continued working on reading files, I have managed to get the program to read the fill and put it into the correct class so I can utilize the different variables that are on the variable individually. 
 ![image](https://user-images.githubusercontent.com/104952471/176549549-921243bd-614f-465b-9caf-b2cdb4d415de.png)
-This part of the code prints out the first piece of data which is in the format of class "Coral" and is the sold variable. SO far happy with my progress my next step is to print the data from the txt file to my GUI.
+This part of the code prints out the first piece of data which is in the format of class "Coral" and is the sold variable. So far happy with my progress, my next step is to print the data from the txt file to my GUI.
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/176549953-b38f21d3-050c-4a66-ae08-34e3274d30f2.png)
@@ -81,7 +81,7 @@ Once the variables are set the data then is transferred onto the GUI to be able 
 
 ![image](https://user-images.githubusercontent.com/104952471/177903655-e316cc3c-d3fb-4a00-97bf-af7c76e915fe.png)
 
-Everything work really well in the test and the program did what it was intended to do. It was able to transfer the data kept in the text file to the GUI and make a math calculation to find the Total Stock of the flower as that data isn't stored on the file. Overall I ma glad that it works and now I will be able to move on to creating the code for the other flowers.
+Everything worked well in the test and the program did what it was intended to do. It was able to transfer the data kept in the text file to the GUI and make a math calculation to find the Total Stock of the flower as that data isn't stored on the file. Overall I am glad that it works and now I will be able to move on to creating the code for the other flowers.
 
 
 ## Week 8 
@@ -92,7 +92,7 @@ At the start of this week, I managed to complete the majority of the Viewing of 
 
 ![image](https://user-images.githubusercontent.com/104952471/177063512-70c7d7f5-52b7-49b0-b432-0c8db63a6e2c.png)
 
-Overall I am happy with how it is working, the GUI needs a little more attention but I want to focus on getting the program itself working before adjusting the GUI. My next step for this week is to program a way to gather data from the GUI and save it to one of the text files. Before I made a start on that a managed to set boundaries for the JSpinners which I am using for the entering of data. The JSpinners won't go below 0 and the maximum isn't determined yet. As I have hit the milestone of completing the viewing section of the program I need to have a third stakeholder meeting to gather any opinions or concerns about the program. I will also ask what the Jspinners maximum should be.
+Overall I am happy with how it is working, the GUI needs a little more attention but I want to focus on getting the program working before adjusting the GUI. My next step for this week is to program a way to gather data from the GUI and save it to one of the text files. Before I made a start on that a managed to set boundaries for the JSpinners which I am using for the entering of data. The JSpinners won't go below 0 and the maximum isn't determined yet. As I have hit the milestone of completing the viewing section of the program I need to have a third stakeholder meeting to gather any opinions or concerns about the program. I will also ask what the Jspinners maximum should be.
 
 Kanban Board
 ![image](https://user-images.githubusercontent.com/104952471/177063378-583ab73e-50db-4ebe-b258-eb644b427f64.png)
@@ -131,7 +131,7 @@ The next step was to check for negative values and decimal points. This step was
 
 ## Stakeholder Meeting 3
 
-In this meeting, I was able to show my stakeholder the program fully operating for the first time. They were very pleased with the result and how data is entered, viewed and stored. However, they were wanting confirmation text when data has been added because after hitting "Save Data" there is no response in the GUI to show that it was successful. The only way to check if the program saved the data successfully is by going to the text file itself. This is a very good idea as it helps with overall usability and will let you know if you saved the data to the incorrect file by mistake.
+In this meeting, I was able to show my stakeholder the program fully operating for the first time. They were very pleased with the result and how data is entered, viewed and stored. However, they were wanting confirmation text when data has been added because after hitting "Save Data" there is no response in the GUI to show that it was successful. The only way to check if the program saved the data successfully is by going to the text file itself. This is an excellent idea as it helps with overall usability and will let you know if you saved the data to the incorrect file by mistake.
 
 ![image](https://user-images.githubusercontent.com/104952471/181117719-649fc215-bff7-41ba-91e7-58393eeb8584.png)
 
@@ -141,7 +141,7 @@ I have added a line of text which appears when data is successfully saved, it al
 
 This week I was able to get my boundary setting complete which was great as it gets me closer to fully finishing my project. I also managed to add comments to my 2 main files while still needing to comment on the last 3. I also added some usability features as requested by the stakeholders and am looking to add their logo in but am encountering an error in its loading. My next steps are to have another look at the loading of the image, comment on the rest of my files and start addressing the implications.
 
-The image below shows my commitment to GitHub as I have been using this tool regularly.
+The image below shows my commitment to GitHub, as I have regularly used this tool.
 ![image](https://user-images.githubusercontent.com/104952471/181639364-5f4e0023-8c7c-4a90-8d1e-c7b04e532704.png)
 
 
@@ -152,9 +152,12 @@ Kanban Board
 
 ## Week 10 
 
-I am coming to the end of the project as I have finished all the required parts of the program. I managed to get the logo to load onto the GUI and have added a bit more error prevention. All I have left to do is some final checks with the Stakeholder and a recording of my program in action, aswell as a final statement regarding the tools I used and summarizing the programming journey. 
+I am coming to the end of the project as I have finished all the required parts of the program. I managed to get the logo to load onto the GUI and have added a bit more error prevention. All I have left to do is some final checks with the Stakeholder and a recording of my program in action, as well as a final statement regarding the tools I used and summarizing the programming journey. 
 
 Kanban Board
 
 ![image](https://user-images.githubusercontent.com/104952471/182957699-835ba0dc-c562-4823-934f-be597c0fcc3e.png)
 
+## Week 11
+
+I have had my final meeting with the Stakeholders and have created a new page called "Final Review". On this page I have put the stakeholder's final verdict on the program itself, My opinion on the program about what I liked and what I would change and I talked about the tools I used to create my digital outcome. All that is left to do is do some finalizing checks of my program and create a video of how the program itself works.
