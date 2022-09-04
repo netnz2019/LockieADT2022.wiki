@@ -1,6 +1,7 @@
 ## Video
+https://drive.google.com/file/d/1WfTUluQy0KdewKudLtKpmjWqc2JXPuPt/view?usp=sharing
 
-Uploading DGTProgram.mp4…
+### Discussion
 
 
 
