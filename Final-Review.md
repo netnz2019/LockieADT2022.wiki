@@ -3,6 +3,7 @@ https://drive.google.com/file/d/1WfTUluQy0KdewKudLtKpmjWqc2JXPuPt/view?usp=shari
 
 ### Discussion
 
+I am very happy with my program and how well it works, I made sure to code things in certain ways to prevent as many errors as possible and keep the layout of it nice and easy to follow. One of the things I did with my program was to keep all my variables separate from each other. For example, my data for my Coral will not cross over with my Red or Sarah data as they are all set in separate files. The separate files are also key to another area of the program which regards the replacement of data. When saving entered data the program adds the newly entered data with the previous data in the file and saves it as a variable. Then clears the file in full and replaces it with the data that was saved as a variable. As each flower is in a separate file it means that when the program clears files to add the new data it has no chance of affecting the other files as they are all separate.
 
 
 ## Conclusion
