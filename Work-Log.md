@@ -139,7 +139,7 @@ I have added a line of text which appears when data is successfully saved, it al
 
 ## Week 9
 
-This week I was able to get my boundary setting complete which was great as it gets me closer to fully finishing my project. I also managed to add comments to my 2 main files while still needing to comment on the last 3. I also added some usability features as requested by the stakeholders and am looking to add their logo in but am encountering an error in its loading. My next steps are to have another look at the loading of the image, comment on the rest of my files and start addressing the implications.
+This week I was able to get my boundary setting complete which was great as it gets me closer to fully finishing my project. I also managed to add comments to my 2 main files while still needing to comment on the last 3. I also added some usability features as requested by the stakeholders and am looking to add their logo but am encountering an error in its loading. My next steps are to have another look at the loading of the image, comment on the rest of my files and start addressing the implications.
 
 The image below shows my commitment to GitHub, as I have regularly used this tool.
 ![image](https://user-images.githubusercontent.com/104952471/181639364-5f4e0023-8c7c-4a90-8d1e-c7b04e532704.png)
@@ -161,3 +161,11 @@ Kanban Board
 ## Week 11
 
 I have had my final meeting with the Stakeholders and have created a new page called "Final Review". On this page I have put the stakeholder's final verdict on the program itself, My opinion on the program about what I liked and what I would change and I talked about the tools I used to create my digital outcome. All that is left to do is do some finalizing checks of my program and create a video of how the program itself works.
+
+## Week 12
+
+I have finished finalizing my program, and have finished my "Final Review" page. I have recorded a video of my program and also have done a discussion regarding some choices I made. I have nothing left to check off regarding my programming all that is left is editing and finalizing all my written information. Apart from that, I am very close to the finishing line. 
+
+Kanban
+
+![image](https://user-images.githubusercontent.com/104952471/188340316-d11162e6-e49f-44e1-9187-af13d777683f.png)
